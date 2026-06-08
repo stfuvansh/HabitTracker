@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Habit Tracker</title>
+        <link rel="stylesheet" href="style.css">
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    </head>
+    <body>
+        <h1>Habit Tracker</h1>
+        <div class="input-row">
+            <input id="habitInput" placeholder="Enter a new habit...">
+            <button id="addBtn"><i class="fa-solid fa-plus"></i> Add Habit</button>
+            <button id="newWeekBtn" onclick="newWeek()">New Week</button>
+        </div>
+        <div class="week-nav">
+            <button id="prevWeekBtn" onclick="prevWeek()"><i class="fa-solid fa-chevron-left"></i> Prev Week</button>
+            <span id="weekLabel"></span>
+            <button id="nextWeekBtn" onclick="nextWeek()">Next Week <i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+        <div id="habitsContainer"></div>
+        <script src="script.js"></script>
+    </body>
+</html>
